@@ -120,7 +120,6 @@ para **comparar** grupos e períodos.
 - Cada fala tem um **tempo reservado (⏱)** e o intervalo no cronômetro (**início → fim**).
 - As falas dos slides ficam entre **100 e 125 palavras por minuto**, um ritmo calmo, com espaço para pausas. Nas demonstrações ao vivo há menos texto (60 a 110 palavras por minuto), para sobrar tempo para os cliques.
 - **[AÇÃO]** indica o que fazer na tela *antes ou durante* a fala.
-- Trechos entre colchetes, como [nome A], devem ser preenchidos.
 - Não é preciso decorar palavra por palavra: o importante é cumprir os tempos e passar as ideias em negrito.
 - As falas estão no plural ("nós") porque o trabalho é apresentado por três pessoas; a divisão de quem fala cada trecho está na seção *Divisão entre as três pessoas*.
 - Em relação à versão de 30 minutos, os slides de teoria foram fundidos (Shneiderman, Keim e interação num só), extração e fluxo viraram um slide, lições e conclusões também, e as descobertas foram enxugadas sem deixar de fora nenhum dos oito insights da Parte 2 (saíram só detalhes, como a visão horária, o histograma de tom, o tom por tema, a Michelle Bolsonaro na rede e o saldo Lula × Flávio por UF).
@@ -131,15 +130,15 @@ Cada pessoa fala cerca de 6 minutos seguidos, sem alternar. Quem apresenta um tr
 
 | Pessoa | Trecho | Cronômetro | Duração | Tela |
 |---|---|---|---|---|
-| **A** | Slides 1–7: abertura, perguntas, teoria, codificação, GDELT e tom, extração e fluxo, tratamentos | 00:00 → 06:00 | 6 min | Só slides |
-| **B** | Tour do dashboard, slide 8 (design), 5.1 (erro nos dados), 5.2 (viés do Lula) e 5.3 (ritmo da cobertura) | 06:00 → 11:45 | 5 min 45 s | Dashboard |
-| **C** | 5.4 (nacional × internacional), 5.5 (agenda), 5.6 (pós-eleição, rede e mapa), slides 9 e 10 (limitações, lições e conclusões) | 11:45 → 18:00 | 6 min 15 s | Dashboard, depois slides |
+| **Luiza** | Slides 1–7: abertura, perguntas, teoria, codificação, GDELT e tom, extração e fluxo, tratamentos | 00:00 → 06:00 | 6 min | Só slides |
+| **Bianca** | Tour do dashboard, slide 8 (design), 5.1 (erro nos dados), 5.2 (viés do Lula) e 5.3 (ritmo da cobertura) | 06:00 → 11:45 | 5 min 45 s | Dashboard |
+| **Pedro** | 5.4 (nacional × internacional), 5.5 (agenda), 5.6 (pós-eleição, rede e mapa), slides 9 e 10 (limitações, lições e conclusões) | 11:45 → 18:00 | 6 min 15 s | Dashboard, depois slides |
 | **Todos** | Slide 11 e perguntas | 18:00 → 20:00 | 2 min | Slides |
 
 - **Trocas:** são só duas, e cada uma tem uma frase de passagem já escrita no roteiro (fim do slide 7 e início da primeira fala de cada trecho seguinte).
-- **Quem não está falando** deixa o próximo trecho pronto: B confere o dashboard (filtros no padrão, botão de páginas automáticas ligado) enquanto A fala, e C deixa a aba *Linha do tempo* à mão enquanto B termina o 5.3.
-- **Ensaio:** B tem o trecho com mais cliques (5.1 e 5.2, as duas descobertas que nunca devem ser cortadas); A pode ensaiar só com os slides.
-- **Perguntas:** cada um responde sobre o que apresentou. A: teoria e tom. B: dados, tratamentos e erros nos dados. C: tema, nacional × internacional, pós-eleição e limitações.
+- **Quem não está falando** deixa o próximo trecho pronto: Bianca confere o dashboard (filtros no padrão, botão de páginas automáticas ligado) enquanto Luiza fala, e Pedro deixa a aba *Linha do tempo* à mão enquanto Bianca termina o 5.3.
+- **Ensaio:** Bianca tem o trecho com mais cliques (5.1 e 5.2, as duas descobertas que nunca devem ser cortadas); Luiza pode ensaiar só com os slides.
+- **Perguntas:** cada um responde sobre o que apresentou. Luiza: teoria e tom. Bianca: dados, tratamentos e erros nos dados. Pedro: tema, nacional × internacional, pós-eleição e limitações.
 - **Se o ritmo atrasar:** o plano de corte vale para a dupla do trecho afetado; quem está falando corta, os outros não precisam mudar nada.
 
 ### Marcos de controle
@@ -148,11 +147,11 @@ Confiram o cronômetro nestes pontos. Se estiverem atrasados, usem o *Plano de c
 
 | Cronômetro | Vocês devem estar começando… | Quem fala |
 |---|---|---|
-| 04:00 | Slide 6 (Extração e fluxo) | A |
-| **06:00** | Demonstração: tour do sistema | **B assume** |
-| 07:30 | Descoberta 5.1 (o erro nos dados) | B |
-| **11:45** | Descoberta 5.4 (nacional × internacional) | **C assume** |
-| 16:00 | Slide 9 (Limitações) | C |
+| 04:00 | Slide 6 (Extração e fluxo) | Luiza |
+| **06:00** | Demonstração: tour do sistema | **Bianca assume** |
+| 07:30 | Descoberta 5.1 (o erro nos dados) | Bianca |
+| **11:45** | Descoberta 5.4 (nacional × internacional) | **Pedro assume** |
+| 16:00 | Slide 9 (Limitações) | Pedro |
 | 18:00 | Slide 11 (Obrigados/perguntas) | Todos |
 
 ### Visão geral
@@ -171,14 +170,14 @@ Confiram o cronômetro nestes pontos. Se estiverem atrasados, usem o *Plano de c
 
 ---
 
-## 🎤 PESSOA A — 00:00 → 06:00
+## 🎤 LUIZA — 00:00 → 06:00
 
 ### BLOCO 1 — Abertura (00:00 – 01:30)
 
 #### Slide 1 — Título · ⏱ 30 s (00:00 → 00:30)
 **Na tela:** título do trabalho, os nossos nomes e uma imagem do dashboard.
 
-> "Boa tarde a todos. Somos [nome A], [nome B] e [nome C], e vamos apresentar a exploração visual da cobertura da imprensa sobre as eleições brasileiras de 2026.
+> "Boa tarde a todos. Somos Luiza, Bianca e Pedro, e vamos apresentar a exploração visual da cobertura da imprensa sobre as eleições brasileiras de 2026.
 > Em outubro, o Brasil escolheu presidente em dois turnos, nos dias 4 e 25. Nesse mês, quase cem mil notícias, escritas em sessenta idiomas, falaram dessa eleição."
 
 #### Slide 2 — Perguntas de pesquisa · ⏱ 1 min (00:30 → 01:30)
@@ -231,11 +230,11 @@ Confiram o cronômetro nestes pontos. Se estiverem atrasados, usem o *Plano de c
 > "No pré-processamento, classificamos cada notícia como **nacional**, se o domínio termina em ponto br ou o texto original é em português, ou como **internacional**.
 > Também **normalizamos os nomes**. Como quase tudo passa por tradução automática, os nomes chegam distorcidos: Lula vira 'Lewis Lula', André Mendonça vira 'Andrew Mendonca' e Guilherme Boulos vira 'Guillaume Boulos'.
 > Removemos entidades que não são pessoas e créditos de fotógrafos, e mantivemos as datas em UTC, para que todos os dias fiquem completos.
-> Mas houve **mais dois tratamentos importantes, que só descobrimos explorando os dados visualmente**. Esses o [nome B] vai mostrar ao vivo agora."
+> Mas houve **mais dois tratamentos importantes, que só descobrimos explorando os dados visualmente**. Esses a Bianca vai mostrar ao vivo agora."
 
 ---
 
-## 🎤 PESSOA B — 06:00 → 11:45
+## 🎤 BIANCA — 06:00 → 11:45
 
 ### BLOCO 4 — Sistema e decisões de design (06:00 – 07:30)
 
@@ -285,10 +284,10 @@ Confiram o cronômetro nestes pontos. Se estiverem atrasados, usem o *Plano de c
 > E a mídia internacional ganha peso: **42%** da cobertura no primeiro turno, **64%** no segundo e **71%** no pós-eleição."
 
 **2.** **[AÇÃO]** Aba *Candidatos* → gráfico de visibilidade diária; troque a métrica para *Participação (% dos artigos do dia)*. · ⏱ 40 s (11:05 → 11:45)
-> "Nos candidatos, o Flávio Bolsonaro, em azul, liderou o **primeiro turno**; o Lula, em vermelho, dominou o pico do **segundo turno**; e o Flávio volta a liderar no pós-eleição, por um motivo que a [nome C] vai mostrar daqui a pouco.
+> "Nos candidatos, o Flávio Bolsonaro, em azul, liderou o **primeiro turno**; o Lula, em vermelho, dominou o pico do **segundo turno**; e o Flávio volta a liderar no pós-eleição, por um motivo que o Pedro vai mostrar daqui a pouco.
 > Em percentual das notícias do dia, o padrão se mantém. Os derrotados no primeiro turno, como Caiado, Zema e Renan Santos, ficaram abaixo de seiscentas notícias cada."
 
-## 🎤 PESSOA C — 11:45 → 18:00
+## 🎤 PEDRO — 11:45 → 18:00
 
 #### 5.4 — Nacional × internacional · ⏱ 1 min 30 s (11:45 → 13:15)
 
@@ -383,6 +382,5 @@ Use as respostas da seção *Perguntas prováveis*, logo abaixo. Se ninguém per
 - [ ] Abas que serão usadas já carregadas uma vez (o primeiro carregamento demora alguns segundos)
 - [ ] Pasta `relatorio/figuras/` aberta como plano B
 - [ ] Ensaiar o bloco 5.1 (é o que mais impressiona e o que tem mais cliques)
-- [ ] Combinar quem é A, B e C e preencher os nomes nas falas e nas frases de passagem
 - [ ] Ensaiar as duas trocas (06:00 e 11:45) em voz alta, com o dashboard
 - [ ] Cronômetro visível, com os marcos de controle (04:00, 07:30, 11:45, 16:00, 18:00) anotados
