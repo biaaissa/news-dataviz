@@ -1,6 +1,6 @@
 # Eleições Brasil 2026 na mídia — dados, insights e roteiro de apresentação
 
-> Material de apoio para a apresentação de até 30 minutos do projeto de Visualização de Informação.
+> Material de apoio para a apresentação de 20 minutos do projeto de Visualização de Informação.
 > Todos os números vêm de `relatorio/estatisticas.json`, gerado por `figuras.py`.
 
 ---
@@ -113,291 +113,242 @@ para **comparar** grupos e períodos.
 
 ---
 
-## Parte 3 — Roteiro com as falas (até 30 minutos)
+## Parte 3 — Roteiro com as falas (20 minutos)
 
 ### Como usar este roteiro
 
 - Cada fala tem um **tempo reservado (⏱)** e o intervalo no cronômetro (**início → fim**).
 - As falas dos slides ficam entre **100 e 125 palavras por minuto**, um ritmo calmo, com espaço para pausas. Nas demonstrações ao vivo há menos texto (60 a 110 palavras por minuto), para sobrar tempo para os cliques.
 - **[AÇÃO]** indica o que fazer na tela *antes ou durante* a fala.
-- Trechos entre colchetes, como [seu nome], devem ser preenchidos.
 - Não é preciso decorar palavra por palavra: o importante é cumprir os tempos e passar as ideias em negrito.
+- As falas estão no plural ("nós") porque o trabalho é apresentado por três pessoas; a divisão de quem fala cada trecho está na seção *Divisão entre as três pessoas*.
+- Em relação à versão de 30 minutos, os slides de teoria foram fundidos (Shneiderman, Keim e interação num só), extração e fluxo viraram um slide, lições e conclusões também, e as descobertas foram enxugadas sem deixar de fora nenhum dos oito insights da Parte 2 (saíram só detalhes, como a visão horária, o histograma de tom, o tom por tema, a Michelle Bolsonaro na rede e o saldo Lula × Flávio por UF).
+
+### Divisão entre as três pessoas
+
+Cada pessoa fala cerca de 6 minutos seguidos, sem alternar. Quem apresenta um trecho também opera o dashboard nele.
+
+| Pessoa | Trecho | Cronômetro | Duração | Tela |
+|---|---|---|---|---|
+| **Luiza** | Slides 1–7: abertura, perguntas, teoria, codificação, GDELT e tom, extração e fluxo, tratamentos | 00:00 → 06:00 | 6 min | Só slides |
+| **Bianca** | Tour do dashboard, slide 8 (design), 5.1 (erro nos dados), 5.2 (viés do Lula) e 5.3 (ritmo da cobertura) | 06:00 → 11:45 | 5 min 45 s | Dashboard |
+| **Pedro** | 5.4 (nacional × internacional), 5.5 (agenda), 5.6 (pós-eleição, rede e mapa), slides 9 e 10 (limitações, lições e conclusões) | 11:45 → 18:00 | 6 min 15 s | Dashboard, depois slides |
+| **Todos** | Slide 11 e perguntas | 18:00 → 20:00 | 2 min | Slides |
+
+- **Trocas:** são só duas, e cada uma tem uma frase de passagem já escrita no roteiro (fim do slide 7 e início da primeira fala de cada trecho seguinte).
+- **Quem não está falando** deixa o próximo trecho pronto: Bianca confere o dashboard (filtros no padrão, botão de páginas automáticas ligado) enquanto Luiza fala, e Pedro deixa a aba *Linha do tempo* à mão enquanto Bianca termina o 5.3.
+- **Ensaio:** Bianca tem o trecho com mais cliques (5.1 e 5.2, as duas descobertas que nunca devem ser cortadas); Luiza pode ensaiar só com os slides.
+- **Perguntas:** cada um responde sobre o que apresentou. Luiza: teoria e tom. Bianca: dados, tratamentos e erros nos dados. Pedro: tema, nacional × internacional, pós-eleição e limitações.
+- **Se o ritmo atrasar:** o plano de corte vale para a dupla do trecho afetado; quem está falando corta, os outros não precisam mudar nada.
 
 ### Marcos de controle
 
-Confira o cronômetro nestes pontos. Se estiver atrasado(a), use o *Plano de corte* no fim desta parte.
+Confiram o cronômetro nestes pontos. Se estiverem atrasados, usem o *Plano de corte* no fim desta parte.
 
-| Cronômetro | Você deve estar começando… |
-|---|---|
-| 06:00 | Slide 7 (Extração dos dados) |
-| 09:00 | Demonstração: tour do sistema |
-| 12:00 | Descoberta 5.1 (o erro nos dados) |
-| 18:00 | Descoberta 5.4 (nacional × internacional) |
-| 24:00 | Slide 11 (Limitações) |
-| 27:00 | Slide 14 (Obrigado/perguntas) |
+| Cronômetro | Vocês devem estar começando… | Quem fala |
+|---|---|---|
+| 04:00 | Slide 6 (Extração e fluxo) | Luiza |
+| **06:00** | Demonstração: tour do sistema | **Bianca assume** |
+| 07:30 | Descoberta 5.1 (o erro nos dados) | Bianca |
+| **11:45** | Descoberta 5.4 (nacional × internacional) | **Pedro assume** |
+| 16:00 | Slide 9 (Limitações) | Pedro |
+| 18:00 | Slide 11 (Obrigados/perguntas) | Todos |
 
 ### Visão geral
 
 | Tempo | Bloco | Telas |
 |---|---|---|
-| 00:00 – 02:00 | 1. Abertura | Slides 1–2 |
-| 02:00 – 06:00 | 2. Fundamentação teórica | Slides 3–6 |
-| 06:00 – 09:00 | 3. Dados e pré-processamento | Slides 7–9 |
-| 09:00 – 12:00 | 4. Sistema e decisões de design | Demonstração + Slide 10 |
-| 12:00 – 24:00 | 5. Descobertas | Demonstração ao vivo |
-| 24:00 – 27:00 | 6. Limitações, lições e conclusões | Slides 11–13 |
-| 27:00 – 30:00 | 7. Encerramento e perguntas | Slide 14 |
+| 00:00 – 01:30 | 1. Abertura | Slides 1–2 |
+| 01:30 – 04:00 | 2. Fundamentação teórica | Slides 3–5 |
+| 04:00 – 06:00 | 3. Dados e pré-processamento | Slides 6–7 |
+| 06:00 – 07:30 | 4. Sistema e decisões de design | Demonstração + Slide 8 |
+| 07:30 – 16:00 | 5. Descobertas | Demonstração ao vivo |
+| 16:00 – 18:00 | 6. Limitações, lições e conclusões | Slides 9–10 |
+| 18:00 – 20:00 | 7. Encerramento e perguntas | Slide 11 |
 
 > **Antes de começar:** deixe o dashboard aberto (`streamlit run app.py`), com os filtros no padrão e o botão "Excluir páginas automáticas" **ligado**. Clique uma vez em cada aba para que elas já estejam carregadas. Deixe a pasta `relatorio/figuras/` aberta como plano B.
 
 ---
 
-### BLOCO 1 — Abertura (00:00 – 02:00)
+## 🎤 LUIZA — 00:00 → 06:00
 
-#### Slide 1 — Título · ⏱ 40 s (00:00 → 00:40)
-**Na tela:** título do trabalho, seu nome e uma imagem do dashboard.
+### BLOCO 1 — Abertura (00:00 – 01:30)
 
-> "Boa tarde a todos. Meu nome é [seu nome] e vou apresentar o meu projeto de Visualização de Informação: a exploração visual da cobertura da imprensa sobre as eleições brasileiras de 2026.
-> Em outubro, o Brasil escolheu presidente em dois turnos, nos dias 4 e 25. Nesse mês, quase cem mil notícias, escritas em sessenta idiomas, falaram dessa eleição.
-> A pergunta central do trabalho é: **o que a visualização interativa consegue revelar sobre como a imprensa, no Brasil e no mundo, cobriu essa disputa?**"
+#### Slide 1 — Título · ⏱ 30 s (00:00 → 00:30)
+**Na tela:** título do trabalho, os nossos nomes e uma imagem do dashboard.
 
-#### Slide 2 — Perguntas de pesquisa · ⏱ 1 min 20 s (00:40 → 02:00)
-**Na tela:** as cinco perguntas (Q1 a Q5).
+> "Boa tarde a todos. Somos Luiza, Bianca e Pedro, e vamos apresentar a exploração visual da cobertura da imprensa sobre as eleições brasileiras de 2026.
+> Em outubro, o Brasil escolheu presidente em dois turnos, nos dias 4 e 25. Nesse mês, quase cem mil notícias, escritas em sessenta idiomas, falaram dessa eleição."
 
-> "Para responder a isso, defini cinco perguntas.
-> A primeira: como o **volume e o tom** da cobertura evoluíram ao longo do mês?
-> A segunda: a imprensa **internacional** enquadra a eleição de forma diferente da **nacional**?
-> A terceira: quais **atores** dominaram a cobertura, e com que tom?
-> A quarta: quais **temas** formaram a agenda em cada fase da eleição?
-> E a quinta: como esses atores se **relacionam** entre si, e quais **regiões** do país aparecem mais?
-> O trabalho se encaixa no segundo caso do enunciado: em vez de implementar uma técnica nova, construí um sistema com bibliotecas prontas e concentrei o esforço na análise dos dados.
-> A apresentação segue essa lógica: primeiro um pouco de teoria, depois os dados e o sistema, e a maior parte do tempo nas descobertas, que vou mostrar ao vivo no dashboard."
+#### Slide 2 — Perguntas de pesquisa · ⏱ 1 min (00:30 → 01:30)
+**Na tela:** a pergunta central e as cinco perguntas (Q1 a Q5).
+
+> "A pergunta central é: **o que a visualização interativa consegue revelar sobre como a imprensa, no Brasil e no mundo, cobriu essa disputa?**
+> Ela se divide em cinco perguntas: como o **volume e o tom** da cobertura evoluíram no mês; se a imprensa **internacional** enquadra a eleição de forma diferente da **nacional**; quais **atores** dominaram a cobertura, e com que tom; quais **temas** formaram a agenda em cada fase; e como os atores se **relacionam** e quais **regiões** do país aparecem mais.
+> O trabalho se encaixa no segundo caso do enunciado: construímos um sistema com bibliotecas prontas e concentramos o esforço na análise. Por isso, a maior parte do tempo vai para as descobertas, que vamos mostrar ao vivo no dashboard."
 
 ---
 
-### BLOCO 2 — Fundamentação teórica (02:00 – 06:00)
+### BLOCO 2 — Fundamentação teórica (01:30 – 04:00)
 
-#### Slide 3 — Visualização exploratória · ⏱ 1 min (02:00 → 03:00)
-**Na tela:** definição de visualização de informação e o mantra de Shneiderman.
+#### Slide 3 — Visualização exploratória e interação · ⏱ 1 min (01:30 → 02:30)
+**Na tela:** o mantra de Shneiderman, os quatro tipos de dado e as quatro interações (filtrar, derivar, navegar, coordenar).
 
-> "Começando pela fundamentação. Visualização de informação é o uso de representações visuais interativas para **ampliar a cognição**, ou seja, para nos ajudar a perceber padrões que não veríamos numa tabela.
-> Na análise exploratória, a gente não parte de hipóteses prontas: as hipóteses **surgem durante a interação** com os dados.
-> O princípio que guiou o projeto foi o mantra de Shneiderman: **visão geral primeiro, depois zoom e filtro, e detalhes sob demanda**.
-> O dashboard foi organizado exatamente nessa ordem: no topo, indicadores e séries temporais dão a visão geral; os filtros permitem recortar; e uma tabela com os links das notícias originais oferece os detalhes. Vocês vão ver que essa ordem foi decisiva para as descobertas."
+> "Visualização de informação é o uso de representações visuais interativas para **ampliar a cognição**. Na análise exploratória, as hipóteses **surgem durante a interação** com os dados.
+> O princípio que guiou o projeto foi o mantra de Shneiderman: **visão geral primeiro, depois zoom e filtro, e detalhes sob demanda**. O dashboard segue essa ordem: indicadores e séries no topo, filtros para recortar e uma tabela com os links das notícias como detalhe.
+> Pela classificação de Keim, o trabalho combina **quatro tipos de dado**: temporal, multidimensional, relacional e geográfico. E usa as quatro interações de Heer e Shneiderman: **filtrar**, **derivar** medidas como o tom médio, **navegar** com zoom e **coordenar**, porque todas as visões respondem aos mesmos filtros."
 
-#### Slide 4 — Tipos de dado e interação · ⏱ 1 min (03:00 → 04:00)
-**Na tela:** os quatro tipos de dado e as quatro interações (filtrar, derivar, navegar, coordenar).
-
-> "Keim propõe classificar as técnicas de visualização em três eixos: o tipo de dado, a técnica visual e a técnica de interação.
-> Este trabalho combina **quatro tipos de dado**: temporal, nas séries de volume e tom; multidimensional, nos temas; relacional, na rede de pessoas; e geográfico, no mapa dos estados.
-> Do lado da interação, usei as dinâmicas descritas por Heer e Shneiderman. **Filtrar**, com filtros globais. **Derivar**, criando medidas como o tom médio e o saldo de menções entre candidatos. **Navegar**, com zoom e deslocamento nos gráficos. E **coordenar**: todas as visões respondem ao mesmo conjunto de filtros, então um recorte feito no topo vale para o painel inteiro."
-
-#### Slide 5 — Codificação visual · ⏱ 1 min (04:00 → 05:00)
+#### Slide 4 — Codificação visual · ⏱ 45 s (02:30 → 03:15)
 **Na tela:** pequenos exemplos de linha, mapa de calor, escala divergente, círculos proporcionais e grafo.
 
-> "Para escolher os gráficos, segui Munzner: a codificação depende do tipo de atributo.
-> **Quantidades** usam posição e comprimento, que são os canais mais precisos; por isso linhas e barras.
-> **Intensidade** usa a luminosidade de uma só cor; por isso os mapas de calor vão do azul claro ao escuro.
-> O **tom** tem um zero com significado, então usei uma escala divergente: laranja para negativo, azul-petróleo para positivo e cinza no neutro.
-> No **mapa**, preferi círculos proporcionais a pintar os estados, porque estados enormes como o Amazonas dominariam visualmente mesmo com poucas menções.
-> E a **rede** é desenhada por um algoritmo de forças, com as comunidades detectadas por modularidade."
+> "Para escolher os gráficos, seguimos Munzner: a codificação depende do tipo de atributo.
+> **Quantidades** usam posição e comprimento, os canais mais precisos: linhas e barras. **Intensidade** usa a luminosidade de uma só cor, nos mapas de calor. O **tom** tem um zero com significado, então usa escala divergente: laranja para negativo e azul-petróleo para positivo.
+> No **mapa**, usamos círculos proporcionais, para que estados grandes como o Amazonas não dominem a imagem. E a **rede** usa um algoritmo de forças, com comunidades detectadas por modularidade."
 
-#### Slide 6 — GDELT e o tom · ⏱ 1 min (05:00 → 06:00)
-**Na tela:** logo/descrição do GDELT e a conta do exemplo de tom.
+#### Slide 5 — GDELT e o tom · ⏱ 45 s (03:15 → 04:00)
+**Na tela:** descrição do GDELT e a conta do exemplo de tom.
 
-> "A fonte dos dados é o **GDELT**, um projeto que lê continuamente notícias do mundo inteiro, em mais de cem idiomas, e extrai automaticamente temas, pessoas, organizações, locais e o tom de cada texto.
-> Como o tom aparece muito nesta apresentação, vale explicar. O GDELT tem dicionários de palavras positivas e negativas. O tom é o **percentual de palavras positivas menos o percentual de negativas**.
-> Por exemplo: um texto de quinhentas palavras, com quinze positivas e vinte negativas, tem três por cento menos quatro por cento, ou seja, **tom menos um**.
-> Importante: o tom mede o **vocabulário** da notícia, não a opinião do jornalista. Por isso ele serve para **comparar** grupos e períodos."
+> "A fonte dos dados é o **GDELT**, que lê continuamente notícias do mundo inteiro, em mais de cem idiomas, e extrai temas, pessoas, organizações, locais e tom.
+> O tom é o **percentual de palavras positivas menos o de negativas**. Um texto de quinhentas palavras, com quinze positivas e vinte negativas, tem três menos quatro, ou seja, **tom menos um**.
+> Ele mede o **vocabulário** da notícia, não a opinião do jornalista. Por isso serve para **comparar** grupos e períodos."
 
 ---
 
-### BLOCO 3 — Dados e pré-processamento (06:00 – 09:00)
+### BLOCO 3 — Dados e pré-processamento (04:00 – 06:00)
 
-#### Slide 7 — Extração dos dados · ⏱ 1 min (06:00 → 07:00)
-**Na tela:** resumo da consulta SQL, o número de registros e um exemplo de registro bruto do campo de locais:
-`4#Sao Paulo, Sao Paulo, Brazil#BR#BR27#...#-23.53#-46.61#...`
+#### Slide 6 — Extração e fluxo do sistema · ⏱ 1 min (04:00 → 05:00)
+**Na tela:** resumo da consulta SQL, o número de registros, um exemplo de registro bruto do campo de locais
+(`4#Sao Paulo, Sao Paulo, Brazil#BR#BR27#...#-23.53#-46.61#...`) e o diagrama BigQuery → Parquet → pré-processamento → módulo de agregação → dashboard e relatório.
 
-> "Agora os dados. Fiz uma consulta SQL no **BigQuery**, onde o GDELT fica hospedado. Selecionei as notícias de 1º a 30 de outubro que tinham o tema eleição e mencionavam o Brasil, ou que tinham termos eleitorais no endereço, em português, inglês ou espanhol.
-> O resultado foram **95 mil registros**.
-> Neste slide há um exemplo de como os dados chegam: cada notícia traz campos empacotados. Este aqui é um local: o tipo, o nome, o país, o código do estado, que é BR27 para São Paulo, e as coordenadas.
-> Uma notícia pode ter dezenas de locais, pessoas e temas nesse formato, então o primeiro trabalho foi desempacotar tudo."
+> "Os dados vieram de uma consulta SQL no **BigQuery**: notícias de 1º a 30 de outubro com o tema eleição e menção ao Brasil, ou com termos eleitorais no endereço. Foram **95 mil registros**.
+> Cada notícia traz campos empacotados, como este local: o tipo, o nome, o país, o código BR27 de São Paulo e as coordenadas.
+> O pré-processamento desempacota tudo em **tabelas longas**, que ligam cada notícia a um tema, a uma pessoa ou a um estado: cerca de **3,3 milhões de linhas**, o que deixa os filtros instantâneos. Um único módulo de agregação alimenta o **dashboard**, em Streamlit e Plotly, e as **figuras do relatório**; assim, os números do painel e do artigo são os mesmos."
 
-#### Slide 8 — Fluxo do sistema · ⏱ 1 min (07:00 → 08:00)
-**Na tela:** diagrama BigQuery → Parquet → pré-processamento → módulo de agregação → dashboard e relatório.
+#### Slide 7 — Tratamentos · ⏱ 1 min (05:00 → 06:00)
+**Na tela:** os tratamentos, com os exemplos de nomes distorcidos.
 
-> "Este é o fluxo do sistema. Os dados saem do BigQuery em formato Parquet.
-> O script de pré-processamento separa os campos e gera **tabelas longas**, em que cada linha liga uma notícia a um tema, a uma pessoa ou a um estado. São cerca de **três milhões e trezentas mil linhas**, e é essa estrutura que deixa os filtros instantâneos.
-> Depois, um módulo central faz todas as agregações. Esse mesmo módulo alimenta o **dashboard**, feito em Streamlit e Plotly, e as **figuras do relatório**, feitas em Matplotlib.
-> Isso garante que os números que vocês veem no painel são exatamente os mesmos do artigo."
-
-#### Slide 9 — Tratamentos · ⏱ 1 min (08:00 → 09:00)
-**Na tela:** os quatro tratamentos, com os exemplos de nomes distorcidos.
-
-> "No pré-processamento, tomei quatro decisões.
-> Primeiro, classifiquei cada notícia como **nacional**, se o domínio termina em ponto br ou o texto original é em português, ou como **internacional**.
-> Segundo, **normalizei os nomes**. Como quase tudo passa por tradução automática, os nomes chegam distorcidos: Lula vira 'Lewis Lula', André Mendonça vira 'Andrew Mendonca', e Guilherme Boulos vira 'Guillaume Boulos'.
-> Terceiro, removi entidades que não são pessoas e créditos de fotógrafos.
-> Quarto, mantive as datas em UTC, para que todos os dias fiquem completos.
-> Mas houve **mais dois tratamentos importantes, que eu só descobri explorando os dados visualmente**. Esses eu vou mostrar ao vivo."
+> "No pré-processamento, classificamos cada notícia como **nacional**, se o domínio termina em ponto br ou o texto original é em português, ou como **internacional**.
+> Também **normalizamos os nomes**. Como quase tudo passa por tradução automática, os nomes chegam distorcidos: Lula vira 'Lewis Lula', André Mendonça vira 'Andrew Mendonca' e Guilherme Boulos vira 'Guillaume Boulos'.
+> Removemos entidades que não são pessoas e créditos de fotógrafos, e mantivemos as datas em UTC, para que todos os dias fiquem completos.
+> Mas houve **mais dois tratamentos importantes, que só descobrimos explorando os dados visualmente**. Esses a Bianca vai mostrar ao vivo agora."
 
 ---
 
-### BLOCO 4 — Sistema e decisões de design (09:00 – 12:00)
+## 🎤 BIANCA — 06:00 → 11:45
 
-#### Demonstração — Tour do sistema · ⏱ 2 min (09:00 → 11:00)
+### BLOCO 4 — Sistema e decisões de design (06:00 – 07:30)
 
-**1.** **[AÇÃO]** Troque para o dashboard e mostre a linha de filtros no topo. · ⏱ 30 s (09:00 → 09:30)
-> "Este é o dashboard. Aqui no topo fica uma **única linha de filtros**: período, tipo de mídia, idioma de origem, veículo e um botão para excluir páginas automáticas, que eu explico daqui a pouco. Esses filtros valem para **todas** as abas."
+#### Demonstração — Tour do sistema · ⏱ 1 min (06:00 → 07:00)
 
-**2.** **[AÇÃO]** No filtro *Mídia*, deixe só "Internacional"; mostre os indicadores mudando; depois volte às duas. · ⏱ 30 s (09:30 → 10:00)
-> "Logo abaixo ficam os indicadores. Se eu selecionar só a mídia internacional, vejam que tudo se atualiza: o número de artigos, de veículos, o tom médio. Volto para as duas."
+**1.** **[AÇÃO]** Troque para o dashboard e mostre a linha de filtros e os indicadores. · ⏱ 30 s (06:00 → 06:30)
+> "Com a teoria e os dados apresentados, vamos ao dashboard. Este é ele. No topo há uma **única linha de filtros**: período, tipo de mídia, idioma de origem, veículo e um botão para excluir páginas automáticas, que explicamos daqui a pouco. Esses filtros valem para **todas** as abas, e os indicadores logo abaixo se atualizam a cada recorte."
 
-**3.** **[AÇÃO]** Clique rapidamente em cada uma das sete abas. · ⏱ 40 s (10:00 → 10:40)
-> "O conteúdo está em sete abas: linha do tempo; candidatos; temas; geografia; rede de atores; veículos e idiomas; e, por último, a tabela de artigos, que leva até a notícia original. É o nível de **detalhes sob demanda**."
+**2.** **[AÇÃO]** Clique rapidamente em cada uma das sete abas e volte para *Linha do tempo*. · ⏱ 30 s (06:30 → 07:00)
+> "O conteúdo está em sete abas: linha do tempo, candidatos, temas, geografia, rede de atores, veículos e idiomas e, por último, a tabela de artigos, que leva à notícia original. É o nível de **detalhes sob demanda**. Todos os gráficos têm tooltip e zoom, e linhas verticais marcam os dois turnos."
 
-**4.** **[AÇÃO]** Volte para *Linha do tempo*; passe o mouse sobre uma barra e dê zoom em um trecho. · ⏱ 20 s (10:40 → 11:00)
-> "Todos os gráficos têm tooltip com o valor exato e zoom. E as linhas verticais marcam o primeiro e o segundo turno em todas as visões temporais."
-
-#### Slide 10 — Decisões de design · ⏱ 1 min (11:00 → 12:00)
+#### Slide 8 — Decisões de design · ⏱ 30 s (07:00 → 07:30)
 **Na tela:** Lula = vermelho, Flávio = azul; paleta testada para daltonismo; rótulos diretos; sem dois eixos.
 
-> "Antes das descobertas, três decisões de design.
-> A primeira: **a cor segue a entidade, não a posição no ranking**. O Lula é sempre vermelho e o Flávio Bolsonaro sempre azul, em qualquer gráfico e com qualquer filtro; quem aprendeu a cor não é enganado depois.
-> A segunda: a paleta foi **validada com um script que simula os três tipos de daltonismo** e mede o contraste com o fundo. Como um dos pares de cores ficou no limite, acrescentei **rótulos diretos** no fim de cada linha, para que a identificação não dependa só da cor.
-> A terceira: nenhum gráfico tem dois eixos verticais, porque isso cria correlações que não existem."
+> "Três decisões de design. A **cor segue a entidade**, não o ranking: o Lula é sempre vermelho e o Flávio Bolsonaro sempre azul, com qualquer filtro. A paleta foi **validada para os três tipos de daltonismo** e, como um par de cores ficou no limite, acrescentamos **rótulos diretos** nas linhas. E nenhum gráfico tem dois eixos verticais, que criam correlações falsas."
 
 ---
 
-### BLOCO 5 — Descobertas, ao vivo (12:00 – 24:00)
+### BLOCO 5 — Descobertas, ao vivo (07:30 – 16:00)
 
-#### 5.1 — O erro nos dados ⭐ · ⏱ 2 min 30 s (12:00 → 14:30)
+#### 5.1 — O erro nos dados ⭐ · ⏱ 2 min (07:30 → 09:30)
 
-**1.** **[AÇÃO]** Aba *Linha do tempo* → **desligue** "Excluir páginas automáticas". · ⏱ 35 s (12:00 → 12:35)
-> "Esta é a primeira descoberta, e a mais importante. Quando olhei o volume pela primeira vez, sem nenhum tratamento, apareceram estes picos: **mais de onze mil notícias no dia 5 e catorze mil no dia 26**. Picos são esperados depois da votação, mas esses pareciam grandes demais."
+**1.** **[AÇÃO]** Aba *Linha do tempo* → **desligue** "Excluir páginas automáticas". · ⏱ 30 s (07:30 → 08:00)
+> "Esta é a primeira descoberta, e a mais importante. Sem nenhum tratamento, o volume mostrava estes picos: **mais de onze mil notícias no dia 5 e catorze mil no dia 26**. Picos depois da votação são esperados, mas esses pareciam grandes demais."
 
-**2.** **[AÇÃO]** Aba *Veículos e idiomas* → aponte o `globo.com` isolado à direita. · ⏱ 35 s (12:35 → 13:10)
-> "Ao mesmo tempo, no gráfico de tom por veículo, o globo ponto com aparecia **completamente isolado**, com tom médio de mais dois. Todos os outros grandes veículos ficavam entre menos um e zero. Um único veículo, muito positivo e com volume enorme: isso pedia investigação."
+**2.** **[AÇÃO]** Aba *Veículos e idiomas* → aponte o `globo.com` isolado à direita. · ⏱ 25 s (08:00 → 08:25)
+> "Ao mesmo tempo, no tom por veículo, o globo ponto com aparecia **completamente isolado**, com tom médio de mais dois. Todos os outros grandes veículos ficavam entre menos um e zero."
 
-**3.** **[AÇÃO]** Aba *Artigos* → digite `zona-eleitoral` → abra uma das URLs. · ⏱ 40 s (13:10 → 13:50)
-> "Então fui para os detalhes. Buscando os endereços, encontrei isto: **milhares de páginas geradas por robô**, uma para cada seção eleitoral, com o título 'resultado das eleições em tal cidade, votação para presidente na escola tal'. São **13.423 páginas**. O tom delas é mais três, porque são textos curtinhos cheios de palavras como 'escola' e 'votação'."
+**3.** **[AÇÃO]** Aba *Artigos* → digite `zona-eleitoral` → abra uma das URLs. · ⏱ 35 s (08:25 → 09:00)
+> "Então fomos para os detalhes. Buscando os endereços, encontramos **13.423 páginas geradas por robô**, uma para cada seção eleitoral: 'resultado das eleições em tal cidade, votação para presidente na escola tal'. O tom delas é mais três, porque são textos curtos cheios de palavras como 'escola' e 'votação'."
 
-**4.** **[AÇÃO]** **Religue** o botão e volte para *Linha do tempo*. · ⏱ 40 s (13:50 → 14:30)
-> "Religando o filtro, os picos voltam ao tamanho real. Sem essa descoberta, eu teria concluído que a mídia nacional foi positiva, que os dias de apuração tiveram muito mais cobertura do que tiveram e que alguns candidatos eram mais citados.
-> E reparem que foi exatamente o mantra: **a visão geral mostrou a anomalia, o filtro isolou o veículo e os detalhes mostraram a causa**. A visualização serviu para **auditar os dados**."
+**4.** **[AÇÃO]** **Religue** o botão e volte para *Linha do tempo*. · ⏱ 30 s (09:00 → 09:30)
+> "Religando o filtro, os picos voltam ao tamanho real. Sem essa descoberta, concluiríamos que a mídia nacional foi positiva e erraríamos o volume e a visibilidade dos candidatos.
+> Foi exatamente o mantra: **a visão geral mostrou a anomalia, o filtro isolou o veículo e os detalhes mostraram a causa**."
 
-#### 5.2 — O GDELT não enxerga o Lula · ⏱ 1 min 30 s (14:30 → 16:00)
+#### 5.2 — O GDELT não enxerga o Lula · ⏱ 1 min (09:30 → 10:30)
 
-**1.** **[AÇÃO]** Aba *Candidatos* → role até o gráfico *Fonte da detecção*. · ⏱ 45 s (14:30 → 15:15)
+**1.** **[AÇÃO]** Aba *Candidatos* → role até o gráfico *Fonte da detecção*. · ⏱ 1 min (09:30 → 10:30)
 > "A segunda descoberta também é sobre os dados. Este gráfico mostra de onde vem cada menção: do campo de pessoas do GDELT, em azul, ou do endereço da notícia, em laranja.
-> Para Jair Bolsonaro, **noventa e nove por cento** vêm do campo de pessoas. Para o Lula, só **dezessete por cento**. O reconhecedor de nomes do GDELT falha com nomes de uma palavra só, como 'Lula'."
+> Para Jair Bolsonaro, **noventa e nove por cento** vêm do campo de pessoas. Para o Lula, só **dezessete por cento**: o reconhecedor de nomes falha com nomes de uma palavra só.
+> Usando só esse campo, que é o mais comum, o Lula pareceria **cinco vezes menos citado** que o Flávio Bolsonaro. Por isso, uma notícia cita um candidato se o nome aparece no campo de pessoas **ou** no endereço."
 
-**2.** **[AÇÃO]** Continue no mesmo gráfico. · ⏱ 45 s (15:15 → 16:00)
-> "Se eu tivesse usado só o campo de pessoas, que é o mais comum, o Lula pareceria **cinco vezes menos citado** que o Flávio Bolsonaro, o que seria um erro grosseiro. Por isso, considerei que uma notícia cita um candidato se o nome aparece no campo de pessoas **ou** no endereço.
-> O mesmo problema afeta 'Bolsonaro' escrito sozinho: na imprensa brasileira, só 119 menções foram atribuídas ao Jair, um número claramente subestimado."
+#### 5.3 — Ritmo da cobertura e dos candidatos · ⏱ 1 min 15 s (10:30 → 11:45)
 
-#### 5.3 — Ritmo da cobertura e dos candidatos · ⏱ 2 min (16:00 → 18:00)
+**1.** **[AÇÃO]** Aba *Linha do tempo* → gráfico de volume diário. · ⏱ 35 s (10:30 → 11:05)
+> "Sem as páginas automáticas, ficam **dois ciclos** bem claros. O pico é **no dia seguinte** à votação: 5 e 26 de outubro, com 10.230 notícias neste último. Entre os turnos, de mil a dois mil por dia.
+> E a mídia internacional ganha peso: **42%** da cobertura no primeiro turno, **64%** no segundo e **71%** no pós-eleição."
 
-**1.** **[AÇÃO]** Aba *Linha do tempo* → gráfico de volume diário. · ⏱ 35 s (16:00 → 16:35)
-> "Agora o ritmo da cobertura. Sem as páginas automáticas, ficam **dois ciclos** bem claros. O pico não é no dia da votação, mas **no dia seguinte**: 5 e 26 de outubro, com 10.230 notícias neste último. Entre os turnos, o volume fica entre mil e dois mil por dia, com quedas nos fins de semana."
+**2.** **[AÇÃO]** Aba *Candidatos* → gráfico de visibilidade diária; troque a métrica para *Participação (% dos artigos do dia)*. · ⏱ 40 s (11:05 → 11:45)
+> "Nos candidatos, o Flávio Bolsonaro, em azul, liderou o **primeiro turno**; o Lula, em vermelho, dominou o pico do **segundo turno**; e o Flávio volta a liderar no pós-eleição, por um motivo que o Pedro vai mostrar daqui a pouco.
+> Em percentual das notícias do dia, o padrão se mantém. Os derrotados no primeiro turno, como Caiado, Zema e Renan Santos, ficaram abaixo de seiscentas notícias cada."
 
-**2.** **[AÇÃO]** Troque para *Horária* e dê zoom nos dias 25 e 26/10. · ⏱ 25 s (16:35 → 17:00)
-> "Na visão por hora, dá para acompanhar a noite de apuração do segundo turno e ver em que momento a cobertura acelera. É o tipo de detalhe que a visão diária esconde."
+## 🎤 PEDRO — 11:45 → 18:00
 
-**3.** **[AÇÃO]** Volte para *Diária*; aba *Candidatos* → gráfico de visibilidade diária. · ⏱ 40 s (17:00 → 17:40)
-> "Nos candidatos: o Flávio Bolsonaro, em azul, liderou a visibilidade no **primeiro turno**. No **segundo turno**, o Lula, em vermelho, dominou o pico. E nos dias seguintes o Flávio volta a liderar, por um motivo que eu mostro daqui a pouco.
-> Os candidatos derrotados no primeiro turno, como Caiado, Zema e Renan Santos, ficaram abaixo de seiscentas notícias cada."
+#### 5.4 — Nacional × internacional · ⏱ 1 min 30 s (11:45 → 13:15)
 
-**4.** **[AÇÃO]** Troque a métrica para *Participação (% dos artigos do dia)*. · ⏱ 20 s (17:40 → 18:00)
-> "Se eu trocar para o percentual das notícias de cada dia, o padrão se mantém. Ou seja, não é só efeito do volume total."
-
-#### 5.4 — Nacional × internacional · ⏱ 2 min (18:00 → 20:00)
-
-**1.** **[AÇÃO]** Aba *Linha do tempo* → gráfico de tom diário. · ⏱ 40 s (18:00 → 18:40)
-> "Agora a segunda pergunta: nacional contra internacional. A linha azul é a mídia nacional e a laranja, a internacional. A azul fica acima **em todos os trinta dias**. A média nacional é **menos zero vírgula quarenta e cinco**, e a internacional, **menos um vírgula cinquenta e oito**. A diferença é estatisticamente significativa, com efeito moderado.
+**1.** **[AÇÃO]** Aba *Linha do tempo* → gráfico de tom diário. · ⏱ 45 s (11:45 → 12:30)
+> "Passando para a segunda pergunta: nacional contra internacional. A linha azul, da mídia nacional, fica acima da laranja **em todos os trinta dias**. A média nacional é **menos zero vírgula quarenta e cinco**, e a internacional, **menos um vírgula cinquenta e oito**: uma diferença estatisticamente significativa, com efeito moderado.
 > As duas se aproximam do neutro nos dias de votação, quando a cobertura fala de comparecimento e apuração."
 
-**2.** **[AÇÃO]** Aba *Veículos e idiomas* → gráfico de idiomas. · ⏱ 30 s (18:40 → 19:10)
-> "Por idioma, as coberturas em **francês, alemão e inglês** são as mais negativas. Entre os estrangeiros, **russo e espanhol** são os menos negativos. Isso sugere que não é só efeito da tradução, porque idiomas traduzidos também diferem muito entre si."
+**2.** **[AÇÃO]** Aba *Veículos e idiomas* → gráfico de idiomas. · ⏱ 20 s (12:30 → 12:50)
+> "Por idioma, **francês, alemão e inglês** são os mais negativos; **russo e espanhol**, os menos negativos entre os estrangeiros. Então não é só efeito da tradução."
 
-**3.** **[AÇÃO]** Role até o histograma de tom. · ⏱ 20 s (19:10 → 19:30)
-> "No histograma, dá para ver que não são só alguns casos extremos: a distribuição internacional **inteira** está deslocada para o lado negativo."
+**3.** **[AÇÃO]** Aba *Candidatos* → gráfico *Tom por ator e tipo de mídia*. · ⏱ 25 s (12:50 → 13:15)
+> "Por candidato, o Lula aparece nas notícias de tom **menos negativo** nas duas mídias, e o Trump nas **mais negativas** da imprensa internacional. Lembrando: é o clima das notícias, não um julgamento sobre a pessoa."
 
-**4.** **[AÇÃO]** Aba *Candidatos* → gráfico *Tom por ator e tipo de mídia*. · ⏱ 30 s (19:30 → 20:00)
-> "E por candidato: o Lula aparece nas notícias de tom **menos negativo** nas duas mídias. O Trump aparece nas **mais negativas** da imprensa internacional. Lembrando: isso é o clima das notícias em que cada um aparece, não um julgamento sobre a pessoa."
+#### 5.5 — A agenda muda a cada fase · ⏱ 1 min 30 s (13:15 → 14:45)
 
-#### 5.5 — A agenda muda a cada fase · ⏱ 2 min (20:00 → 22:00)
+**1.** **[AÇÃO]** Aba *Temas* → mapa de calor *Temas por fase*. · ⏱ 45 s (13:15 → 14:00)
+> "Agora a agenda. Este mapa de calor mostra o percentual de notícias de cada fase em cada tema.
+> Antes e durante o primeiro turno, aparecem **educação e emprego**. Entre os turnos, sobem **economia**, com vinte e quatro por cento, e **preços**, com vinte. No segundo turno, **democracia** chega a trinta e dois por cento. E no pós-eleição explodem **corrupção e fraude eleitoral**."
 
-**1.** **[AÇÃO]** Aba *Temas* → mapa de calor *Temas por fase*. · ⏱ 40 s (20:00 → 20:40)
-> "A quarta pergunta é sobre a agenda. Este mapa de calor mostra o percentual de notícias de cada fase em cada tema.
-> Antes e durante o primeiro turno, aparecem temas como **educação e emprego**. Entre os turnos, sobem **economia**, com vinte e quatro por cento, e **preços**, com vinte. No segundo turno, **democracia** chega ao máximo, trinta e dois por cento. E no pós-eleição explodem **corrupção e fraude eleitoral**."
+**2.** **[AÇÃO]** Suba até o mapa de calor diário e aponte a linha *Corrupção* no dia 19/10. · ⏱ 25 s (14:00 → 14:25)
+> "No mapa diário, há um degrau de corrupção no **dia 19**. Ele coincide com o primeiro debate do segundo turno e com uma troca de desafios sobre **quebra de sigilos bancários**."
 
-**2.** **[AÇÃO]** Suba até o mapa de calor diário e aponte a linha *Corrupção* no dia 19/10. · ⏱ 30 s (20:40 → 21:10)
-> "No mapa diário, vejam este degrau de corrupção no **dia 19**. Indo aos detalhes, ele coincide com o primeiro debate do segundo turno e com uma troca de desafios entre os candidatos sobre **quebra de sigilos bancários**."
+**3.** **[AÇÃO]** Aponte a linha *Florestas/Amazônia* no mapa de calor. · ⏱ 20 s (14:25 → 14:45)
+> "Um alerta: 'florestas e rios' aparece em trinta a quarenta e cinco por cento das notícias, o tempo todo. Provavelmente o classificador confunde '**Rio**', de Rio de Janeiro, com rio."
 
-**3.** **[AÇÃO]** Mostre o gráfico *Tom associado a cada tema*. · ⏱ 25 s (21:10 → 21:35)
-> "O tom por tema é coerente: **fraude eleitoral, crime e corrupção** são os mais negativos, enquanto educação e emprego ficam perto de menos um."
+#### 5.6 — Pós-eleição, rede e mapa · ⏱ 1 min 15 s (14:45 → 16:00)
 
-**4.** **[AÇÃO]** Aponte a linha *Florestas/Amazônia* no mapa de calor. · ⏱ 25 s (21:35 → 22:00)
-> "Um alerta de interpretação: o tema 'florestas e rios' aparece em trinta a quarenta e cinco por cento das notícias, o tempo todo. Muito provavelmente o classificador confunde '**Rio**', de Rio de Janeiro e Rio Grande do Sul, com rio. É um bom exemplo de por que dados automáticos exigem cuidado."
+**1.** **[AÇÃO]** No filtro *Período*, selecione 27/10 a 30/10 e mostre os indicadores. · ⏱ 35 s (14:45 → 15:20)
+> "No pós-eleição, de 27 a 30 de outubro, **setenta e um por cento** das notícias são estrangeiras, e é a fase **mais negativa** do mês. Pelas manchetes, elas tratam da contestação do resultado pelo Flávio, da ida dele aos Estados Unidos e de declarações do Trump sobre suposta fraude. Ressaltamos: é **o que as manchetes dizem**; o resultado oficial é do TSE."
 
-#### 5.6 — O pós-eleição · ⏱ 1 min (22:00 → 23:00)
-
-**1.** **[AÇÃO]** No filtro *Período*, selecione 27/10 a 30/10. · ⏱ 30 s (22:00 → 22:30)
-> "Agora o pós-eleição. Selecionando de 27 a 30 de outubro, vejam os indicadores: **setenta e um por cento** das notícias são estrangeiras, e é a fase **mais negativa** do mês. Corrupção chega a **quarenta e seis por cento** das notícias no dia 28, e fraude eleitoral sobe de dois para doze por cento."
-
-**2.** **[AÇÃO]** Volte o período para o mês inteiro. · ⏱ 30 s (22:30 → 23:00)
-> "Pelas manchetes, essas notícias tratam da reação ao resultado: a contestação pelo Flávio Bolsonaro, a ida dele aos Estados Unidos e declarações do Trump sobre suposta fraude. Por isso o Trump tem seu pico nesta fase, quase sempre em mídia estrangeira.
-> Ressalto que isso é **o que as manchetes dizem**; o resultado oficial é do TSE."
-
-#### 5.7 — Rede e mapa · ⏱ 1 min (23:00 → 24:00)
-
-**1.** **[AÇÃO]** Aba *Rede de atores* → mexa no controle *Coocorrência mínima* e abra *Comunidades detectadas*. · ⏱ 35 s (23:00 → 23:35)
-> "Na rede de pessoas, o tamanho é o número de notícias e as linhas ligam quem aparece junto. No centro estão os Bolsonaro, o Lula e o Trump, cercados por **Milei, Sheinbaum, Putin e Netanyahu**: a eleição foi lida dentro da **geopolítica das Américas**. A Michelle Bolsonaro tem a maior intermediação: ela é a ponte para atores do Congresso e do Judiciário."
-
-**2.** **[AÇÃO]** Aba *Geografia* → selecione *Saldo de menções Lula × Flávio*. · ⏱ 25 s (23:35 → 24:00)
-> "No mapa, **São Paulo, Distrito Federal e Rio** concentram as menções; o DF aparece por sediar TSE, STF e governo. Pelo saldo de menções, **Pernambuco** é o estado mais favorável ao Lula, e o DF é o único dos dez mais citados com saldo favorável ao Flávio."
+**2.** **[AÇÃO]** Volte o período para o mês inteiro → aba *Rede de atores* → depois aba *Geografia*. · ⏱ 40 s (15:20 → 16:00)
+> "Na rede de pessoas, os Bolsonaro, o Lula e o Trump estão no centro, cercados por **Milei, Sheinbaum, Putin e Netanyahu**: a eleição foi lida dentro da **geopolítica das Américas**.
+> No mapa, **São Paulo, Distrito Federal e Rio** concentram as menções; o DF aparece por sediar TSE, STF e governo."
 
 ---
 
-### BLOCO 6 — Limitações, lições e conclusões (24:00 – 27:00)
+### BLOCO 6 — Limitações, lições e conclusões (16:00 – 18:00)
 
-#### Slide 11 — Limitações · ⏱ 1 min (24:00 → 25:00)
+#### Slide 9 — Limitações · ⏱ 45 s (16:00 → 16:45)
 **Na tela:** as quatro limitações.
 
-> "Voltando aos slides, as limitações.
-> A principal é sobre o **tom**: ele é calculado contando palavras, quase sempre sobre uma tradução automática, e **não sabe a quem o sentimento se dirige**. Uma frase como 'Lula venceu e Flávio sofreu dura derrota' mistura positivo e negativo para pessoas diferentes.
-> Segundo, há **erros de tradução e de classificação**, como os nomes distorcidos e o tema das florestas.
-> Terceiro, o GDELT **não é uma amostra representativa** de toda a imprensa: ele cobre o que consegue indexar online.
-> E, por fim, a divisão entre nacional e internacional por domínio e idioma é uma **aproximação**."
+> "Voltando aos slides, as limitações. A principal é o **tom**: ele conta palavras, quase sempre sobre uma tradução automática, e **não sabe a quem o sentimento se dirige**. 'Lula venceu e Flávio sofreu dura derrota' mistura positivo e negativo para pessoas diferentes.
+> Além disso, há **erros de tradução e de classificação**, o GDELT **não é uma amostra representativa** da imprensa, e a divisão entre nacional e internacional é uma **aproximação**."
 
-#### Slide 12 — Lições sobre visualização · ⏱ 1 min (25:00 → 26:00)
-**Na tela:** as quatro lições.
+#### Slide 10 — Lições e conclusões · ⏱ 1 min 15 s (16:45 → 18:00)
+**Na tela:** as lições sobre visualização, as três mensagens e os trabalhos futuros.
 
-> "O que eu tiro de lição sobre visualização?
-> Primeiro, a **visão geral** foi o que revelou as anomalias: os picos e aquele ponto isolado do globo.
-> Segundo, os **detalhes sob demanda** foram essenciais: sem a tabela com os links, eu teria visto o problema, mas não a causa.
-> Terceiro, vale **visualizar a qualidade dos próprios dados**: o gráfico de fonte da detecção evitou uma conclusão errada sobre os candidatos.
-> E quarto, os **filtros coordenados** permitiram comparar fases e mídias sem refazer nenhum gráfico.
-> Em resumo, a visualização não serviu só para mostrar resultados, mas para **chegar neles de forma correta**."
-
-#### Slide 13 — Conclusões · ⏱ 1 min (26:00 → 27:00)
-**Na tela:** as três mensagens e os trabalhos futuros.
-
-> "Para concluir, três mensagens.
-> Primeira: a exploração visual **encontrou e corrigiu dois problemas sérios** nos dados, as páginas automáticas e o viés contra o nome do Lula.
-> Segunda: a **imprensa internacional foi consistentemente mais negativa** que a nacional, e ganhou peso a cada fase da eleição.
-> Terceira: a agenda migrou de **propostas para economia, depois para democracia, e terminou em corrupção e fraude**, num pós-eleição tratado como notícia internacional.
-> Como trabalhos futuros, quero usar as dimensões emocionais do GDELT, detectar mudanças de padrão automaticamente, analisar o tom frase a frase e comparar com as eleições de 2018 e 2022."
+> "A lição sobre visualização é que ela não serviu só para mostrar resultados, mas para **chegar neles de forma correta**: a **visão geral** revelou as anomalias, os **detalhes sob demanda** mostraram a causa, e **visualizar a qualidade dos próprios dados** evitou uma conclusão errada sobre os candidatos.
+> Para concluir, três mensagens. Primeira: a exploração visual **encontrou e corrigiu dois problemas sérios** nos dados, as páginas automáticas e o viés contra o nome do Lula. Segunda: a **imprensa internacional foi consistentemente mais negativa** que a nacional, e ganhou peso a cada fase. Terceira: a agenda migrou de **propostas para economia, depois para democracia, e terminou em corrupção e fraude**.
+> Como trabalhos futuros, queremos usar as dimensões emocionais do GDELT, analisar o tom frase a frase e comparar com as eleições de 2018 e 2022."
 
 ---
 
-### BLOCO 7 — Encerramento (27:00 – 30:00)
+## 🎤 TODOS — 18:00 → 20:00
 
-#### Slide 14 — Obrigado(a) e perguntas · ⏱ 20 s de fala + até 2 min 40 s de perguntas (27:00 → 30:00)
-**Na tela:** "Obrigado(a)!", seu contato e o link ou caminho do código.
+### BLOCO 7 — Encerramento (18:00 – 20:00)
 
-> "Muito obrigado(a) pela atenção. O código, o dashboard e o relatório estão disponíveis. Fico à disposição para perguntas."
+#### Slide 11 — Obrigados e perguntas · ⏱ 15 s de fala + até 1 min 45 s de perguntas (18:00 → 20:00)
+**Na tela:** "Obrigados!", os nossos contatos e o link ou caminho do código.
+
+> "Muito obrigados pela atenção. O código, o dashboard e o relatório estão disponíveis. Ficamos à disposição para perguntas."
 
 Use as respostas da seção *Perguntas prováveis*, logo abaixo. Se ninguém perguntar, ofereça à turma uma busca ao vivo na aba **Artigos** (ex.: `debate`, `urna`, `pesquisa`).
 
@@ -407,8 +358,8 @@ Use as respostas da seção *Perguntas prováveis*, logo abaixo. Se ninguém per
 
 | Tempo disponível | O que cortar (e quanto você ganha) |
 |---|---|
-| **~25 min** | Junte os slides 3 e 4 em um só (−1 min). Em 5.3, pule a fala 2, da visão horária (−25 s). Em 5.4, pule a fala 3, do histograma (−20 s). Em 5.5, pule a fala 4, das florestas (−25 s). Encurte as perguntas para 2 min (−40 s). Total: cerca de 3 min a menos. Ajuste os demais tempos proporcionalmente. |
-| **~20 min** | Além do anterior: corte o slide 12, de lições (−1 min). Corte o slide 8, do fluxo (−1 min). Em 5.4, pule a fala 2, dos idiomas (−30 s). Junte 5.6 e 5.7 usando só as falas 5.6-1 e 5.7-1 (−55 s). Encurte o tour do sistema para as falas 1 e 3 (−50 s). |
+| **~17 min** | Corte o slide 4, de codificação visual, e diga só a frase da escala divergente no slide 5 (−40 s). Em 5.4, pule a fala 2, dos idiomas (−20 s). Em 5.5, pule a fala 3, das florestas (−20 s). Em 5.6, pule a fala 2, da rede e do mapa (−40 s). Encurte as perguntas para 1 min (−45 s). Total: cerca de 3 min a menos. |
+| **~15 min** | Além do anterior: corte o slide 8, de decisões de design (−30 s). No tour, fique só com a fala 1 (−30 s). No slide 6, pule a explicação do registro bruto (−20 s). Em 5.3, pule a fala 2, da visibilidade dos candidatos (−40 s). No slide 10, pule o parágrafo das lições (−25 s). Total: cerca de 5 min 20 s a menos. Ajuste os demais tempos proporcionalmente. |
 | **Qualquer duração** | **Nunca corte o 5.1** (erro nos dados) nem o **5.2** (viés do Lula): são as descobertas mais originais do trabalho. |
 
 ---
@@ -431,4 +382,5 @@ Use as respostas da seção *Perguntas prováveis*, logo abaixo. Se ninguém per
 - [ ] Abas que serão usadas já carregadas uma vez (o primeiro carregamento demora alguns segundos)
 - [ ] Pasta `relatorio/figuras/` aberta como plano B
 - [ ] Ensaiar o bloco 5.1 (é o que mais impressiona e o que tem mais cliques)
-- [ ] Cronômetro visível
+- [ ] Ensaiar as duas trocas (06:00 e 11:45) em voz alta, com o dashboard
+- [ ] Cronômetro visível, com os marcos de controle (04:00, 07:30, 11:45, 16:00, 18:00) anotados
